@@ -5,7 +5,10 @@ Project Abstract
 
 Customer
 --------
-**shallWeGame** targets gamers...
+**shallWeGame** targets ...
+* General Customers
+  * 
+* Specific Customers: Gamers
   * who likes to share their game lives
   * who wants to find anonymous gamers to play with
   * who likes to see posts about games or gamers they like
