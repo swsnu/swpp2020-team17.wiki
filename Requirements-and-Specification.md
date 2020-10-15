@@ -29,7 +29,8 @@ The characteristics of two services are specified below.
   * Bulletin boards are distinguished by games so that users can upload related posts.
   * Information and news about games are provided by journalists or normal users.
   
-**shallWeGame** 
+**shallWeGame** is similar to Instagram in the form of microblog. Users can share posts with short texts and images. Also, **shallWeGame** borrows the concept of 'follow' in Instagram, so that users form and reinforce social relationships through posts and communication. We expand the use of this functionality for gamers to play game together. If users follow other users, they not only see posts of followers but also invite them to chatroom. **shallWeGame**  
+
 
 
 User Stories
