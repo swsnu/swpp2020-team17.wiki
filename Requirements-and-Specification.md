@@ -6,13 +6,14 @@ Project Abstract
 Customer
 --------
 **shallWeGame** targets ...
-* General Customers
-  * who likes to see posts about games
+* General Customers:
+  * People who likes to see posts about games
 
-* Specific Customers: Gamers
-  * who likes to share their game lives
-  * who wants to find anonymous gamers to play with
-  * who likes to see posts about games or gamers they like
+* Specific Customers: 
+  * Gamers
+    * who likes to share their game lives
+    * who wants to find anonymous gamers to play with
+    * who likes to see posts about games or gamers they like
 
 
 Competitive Landscape
