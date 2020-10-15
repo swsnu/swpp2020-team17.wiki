@@ -40,7 +40,7 @@ The characteristics of two services are specified below.
 ![img1](https://github.com/swsnu/swpp2020-team17/Inven_and_Instagram.png)
 
   
-**shallWeGame** is similar to Instagram in the form of microblog. Users can share posts with short texts and images. Also, **shallWeGame** borrows the concept of 'follow' in Instagram, so that users form and reinforce social relationships through posts and communication. We expand the use of this functionality for gamers to play game together. If users follow other users, they not only see posts of followers but also invite them to chatroom. 
+**shallWeGame** is similar to Instagram in the form of microblog. Users can share posts with short texts and images. Also, **shallWeGame** borrows the concept of 'follow' in Instagram, so that users form and reinforce social relationships through posts and communication. We expand the use of this functionality for gamers to play game together. If users follow other users, they not only see posts of followers but also invite them to chatroom.    
 **shallWeGame** is alike Inven as SNS for gamers. However, **shallWeGame** limits the form of posts to show posts in a catchy way. Also, unlike Inven, **shallWeGame** provides private space for individuals such that they can express their identity as gamers and share their own gaming lives. In addition, users can find other users to play with among their followers or even globally.
 
 To sum up, **shallWeGame** is distinct from the existing services by the following properties:
