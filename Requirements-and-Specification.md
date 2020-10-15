@@ -30,10 +30,10 @@ The characteristics of two services are specified below.
   * Posts are relatively long and can contain many images.
   * Information and news about games are provided by journalists or normal users.
 
-![screensh](./Inven_and_Instagram.png)
+![](/Inven_and_Instagram.png)
 
   
-**shallWeGame** is similar to Instagram in the form of microblog. Users can share posts with short texts and images. Also, **shallWeGame** borrows the concept of 'follow' in Instagram, so that users form and reinforce social relationships through posts and communication. We expand the use of this functionality for gamers to play game together. If users follow other users, they not only see posts of followers but also invite them to chatroom. **shallWeGame** is also alike Inven as SNS for gamers. Posts in Inven have no limitation in the number of pictures or length of texts, on the other hand, **shallwegame** simplifies the form of posts to show posts catchy and easily accessible. 개인화된 아이덴티티
+**shallWeGame** is similar to Instagram in the form of microblog. Users can share posts with short texts and images. Also, **shallWeGame** borrows the concept of 'follow' in Instagram, so that users form and reinforce social relationships through posts and communication. We expand the use of this functionality for gamers to play game together. If users follow other users, they not only see posts of followers but also invite them to chatroom. **shallWeGame** is also alike Inven as SNS for gamers. Posts in Inven have no limitation in the number of pictures or length of texts, on the other hand, **shallWeGame** simplifies the form of posts to show posts in a catchy way. Also, unlike Inven which has bulletin boards focosed on games, **shallWeGame** provide 개인화된 아이덴티티
 
 
 
