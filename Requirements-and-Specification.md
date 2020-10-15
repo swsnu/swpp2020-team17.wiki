@@ -53,11 +53,6 @@ User Stories
 ------------
 
 
-
-User Interface Requirements
----------------------------
-[[images/wireframe@2x_201016.png]]
-
 ### Common Features
 > **Story 1**
 >	> **Feature:** User wants to watch posts only with clicked(enabled?) tags
@@ -471,3 +466,8 @@ User Interface Requirements
 >>Then user should be on the 'chat room list' page
 >>When user who exit is the host of the chat room,
 >>Then members of the chat room see next member become the host</code></pre>
+
+
+User Interface Requirements
+---------------------------
+[[images/wireframe@2x_201016.png]]
