@@ -7,7 +7,7 @@ Customer
 --------
 **shallWeGame** targets ...
 * General Customers
-  * who likes to watch famous streamers play
+  * who likes to see posts about games
 
 * Specific Customers: Gamers
   * who likes to share their game lives
