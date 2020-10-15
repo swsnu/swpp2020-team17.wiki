@@ -5,7 +5,7 @@ Project Abstract
 
 Customer
 --------
-* Gamers
+**shallWeGame** targets gamers...
   * who likes to share their game lives
   * who wants to find anonymous gamers to play with
   * who likes to see posts about games or gamers they like
@@ -27,9 +27,10 @@ The characteristics of two services are specified below.
 * Inven
   * Inven is a non-microblog SNS that is actively used by many gamers in Korea. 
   * Bulletin boards are distinguished by games so that users can upload related posts.
+  * Posts are relatively long and can contain many images.
   * Information and news about games are provided by journalists or normal users.
   
-**shallWeGame** is similar to Instagram in the form of microblog. Users can share posts with short texts and images. Also, **shallWeGame** borrows the concept of 'follow' in Instagram, so that users form and reinforce social relationships through posts and communication. We expand the use of this functionality for gamers to play game together. If users follow other users, they not only see posts of followers but also invite them to chatroom. **shallWeGame**  
+**shallWeGame** is similar to Instagram in the form of microblog. Users can share posts with short texts and images. Also, **shallWeGame** borrows the concept of 'follow' in Instagram, so that users form and reinforce social relationships through posts and communication. We expand the use of this functionality for gamers to play game together. If users follow other users, they not only see posts of followers but also invite them to chatroom. **shallWeGame** is also alike Inven as SNS for gamers. Posts in Inven have no limitation in the number of pictures or length of texts, on the other hand, **shallwegame**은 이를 간결화함으로써 
 
 
 
