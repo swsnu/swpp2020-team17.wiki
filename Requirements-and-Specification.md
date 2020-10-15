@@ -131,6 +131,29 @@ User Stories
 >> User should sign in and redirected to main-page
 >></code></pre>
 
+### My Page
+> **Story 1**
+>	> **Feature:** User can see post with its tags and contents from post thumbnail
+>	>
+>	> **Actors:** Any users   
+>	>
+>	> **Precondition:** User is recently on My Page or Friend's Page
+>	>
+>	> **Trigger:** User clicks post
+>	>
+>	> **Scenario:**
+>	> <pre><code>1. User wants to see post with its tags and contents
+>	> 2. User clicks certain post
+>	> 3. Clicked post are zoomed to show its tags and contents
+>	> 4. User clicks zoomed post to close zoomed post</code></pre>
+>	> 
+>	> **Exceptions:** None
+>	> 
+>	> **Acceptance Test:**
+>	> <pre><code>Given that User is recently on My Page or Friend's page
+>	> When user clicks certain post
+>	> And post is zoomed</code></pre>
+
 ### Friends page
 > **Story 1**
 >	> **Feature:** User wants to follow other user
