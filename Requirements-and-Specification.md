@@ -103,6 +103,34 @@ User Stories
 >	> 
 >	> When user rejects “shallWe”
 >	> Nothing happens </code></pre>
+
+### Login page
+
+>
+>**Story 1**
+>
+>>**Feature**: User can sign in
+>>
+>>**Actors**: Users who not logged in
+>>
+>>**Precondition**: The user must be registered and not logged in
+>>
+>>**Trigger**: User clicks 'sign in' button
+>>
+>>**Scenario**
+>><pre><code>1. User wants to sign in
+>>2. User enters ID and password input
+>>3. User clicks on the 'sign in' button
+>>4.Then user logged in and redirected to the main page </code></pre>
+>>
+>>**Exceptions**: 
+>><pre><code>When user enters wrong ID or password, warning alert is appeared and can't logged in</code></pre>
+>>
+>>**Acceptance Test**: 
+>><pre><code>Given user entering ID and password and clicking 'sign in' button 
+>> User should sign in and redirected to main-page
+>></code></pre>
+
 ### Friends page
 > **Story 1**
 >	> **Feature:** User wants to follow other user
