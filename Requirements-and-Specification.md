@@ -1,3 +1,9 @@
+Document Revision History
+-------------------------
+Rev. 1.0 2020-10-16 - initial version
+- 1.0 : Initial Version
+
+
 Project Abstract
 ----------------
 **shallWeGame** provides neat and efficient platform for gamers to share daily game routines. Users can freely show their identities as an active playing gamer by posting their game lives. Also, they can look for other gamers to play with, see posts about games they like or that their followers have posted. In **shallWeGame**, users can send 'shallWe' privately to whom they hope to play with through posts. We expect our service to be a platform that users actively communicate with other gamers on specific games they like, and easily accessible to those who are interested in games.
