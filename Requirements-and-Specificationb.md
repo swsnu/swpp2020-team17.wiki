@@ -1,0 +1,42 @@
+Project Abstract
+----------------
+**shallWeGame** provides neat and efficient platform for gamers to share daily game routines. Users can freely show their identities as an active playing gamer by posting their game lives. Also, they can look for other gamers to play with, see posts about games they like or that their followee have posted. In **shallWeGame**, users can send 'shallWe' privately to whom they hope to play with through posts. We expect our service to be a platform that users actively communicate with other gamers on specific games they like, and easily accessible to those who are interested in games.
+
+
+Customer
+--------
+* Gamers
+  * who likes to share their game lives
+  * who wants to find anonymous gamers to play with
+  * who likes to see posts about games or gamers they like
+
+
+Competitive Landscape
+---------------------
+**shallWeGame** is a microblog for gamers. Microblog is a kind of social network service(SNS), which delivers fragmented information with one or two sentences posted by individuals in real time. In this section, we compare **shallWeGame** with two existing services: 'Instagram', a microblog service, and 'Inven', a non-microblog SNS for gamers.
+
+The characteristics of two services are as specified below.
+
+* Instagram 
+  * Instagram is a microblog worldwide which focuses on sharing images. 
+  * Users can follow people who are their friends in real life.
+  * Users can follow people who post images they are interested in.
+  * Hashtags are used to search posts related to certain topics.
+  * Some users posts images and follow others for commercial purposes
+  
+* Inven
+  * Inven is a non-microblog SNS that is actively used by many gamers in Korea. 
+  * Bulletin boards are distinguished by games so that users can upload related posts.
+  * Information and news about games are provided by journalist or normal users.
+  
+
+
+
+User Stories
+------------
+
+
+
+User Interface Requirements
+---------------------------
+
