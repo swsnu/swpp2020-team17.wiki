@@ -65,7 +65,9 @@ User Stories
 >	>
 >	> **Actors:** Any users   
 >	>
->	> **Precondition:** User is recently on Post page or My Page, or the other user’s page
+>	> **Precondition:** 
+>	> <pre><code>The user must be registered and logged in   
+>	> User is recently on Post page or My Page, or the other user’s page</code></pre>
 >	>
 >	> **Trigger:** User clicks unclicked tag
 >	>
@@ -85,7 +87,9 @@ User Stories
 >	>
 >	> **Actors:** Any users   
 >	>
->	> **Precondition:** “shallWe” receiver must have enabled “shallWe”
+>	> **Precondition:** 
+>	> <pre><code>The user must be registered and logged in   
+>	> “shallWe” receiver must have enabled “shallWe”</code></pre>
 >	>
 >	> **Trigger:** User clicks “shallWe” either on receiver’s post or page
 >	>
@@ -143,8 +147,10 @@ User Stories
 >	>
 >	> **Actors:** Any users   
 >	>
->	> **Precondition:** User is recently on My Page or Friend's Page
->	>
+>	> **Precondition:** 
+>	> <pre><code>The user must be registered and logged in   
+>	> User is recently on My Page or Friend's Page</code></pre>
+>	> 
 >	> **Trigger:** User clicks post
 >	>
 >	> **Scenario:**
@@ -166,8 +172,10 @@ User Stories
 >	>
 >	> **Actors:** Any users   
 >	>
->	> **Precondition:** User is recently on the other user’s page
->	>
+>	> **Precondition:** 
+>	> <pre><code>The user must be registered and logged in   
+>	> User is recently on the other user’s page</code></pre>
+>	> 
 >	> **Trigger:** User clicks follow button on the other user’s page
 >	>
 >	> **Scenario:**
@@ -188,8 +196,10 @@ User Stories
 >	>
 >	> **Actors:** Any users   
 >	>
->	> **Precondition:** User is online and has received more than one “shallWe”
->	>
+>	> **Precondition:** 
+>	> <pre><code>The user must be registered and logged in   
+>	> User is online and has received more than one “shallWe”</code></pre>
+>	> 
 >	> **Trigger:** User clicks Sure button
 >	>
 >	> **Scenario:**
@@ -208,8 +218,10 @@ User Stories
 >	>
 >	> **Actors:** Any users   
 >	>
->	> **Precondition:** User must be on Chatroom List page
->	>
+>	> **Precondition:** 
+>	> <pre><code>The user must be registered and logged in   
+>	> User must be on Chatroom List page</code></pre>
+>	> 
 >	> **Trigger:** User clicks “Create New Room” button
 >	>
 >	> **Scenario:**
@@ -229,8 +241,10 @@ User Stories
 >	>
 >	> **Actors:** Any users   
 >	>
->	> **Precondition:** User has more than one tag and recently on Setting page
->	>
+>	> **Precondition:** 
+>	> <pre><code>The user must be registered and logged in   
+>	> User has more than one tag and recently on Setting page</code></pre>
+>	> 
 >	> **Trigger:** User clicks tag on Setting page
 >	>
 >	> **Scenario:**
@@ -250,8 +264,10 @@ User Stories
 >	>
 >	> **Actors:** Any users   
 >	>
->	> **Precondition:** User must be on Setting page
->	>
+>	> **Precondition:** 
+>	> <pre><code>The user must be registered and logged in   
+>	> User must be on Setting page</code></pre>
+>	> 
 >	> **Trigger:** User toggles “shallWe”
 >	>
 >	> **Scenario:**
@@ -272,8 +288,10 @@ User Stories
 >	>
 >	> **Actors:** Any users   
 >	>
->	> **Precondition:** User is recently on Post Page and watching Friend’s posts
->	>
+>	> **Precondition:** 
+>	> <pre><code>The user must be registered and logged in   
+>	> User is recently on Post Page and watching Friend’s posts</code></pre>
+>	> 
 >	> **Trigger:** User toggles to Global posts
 >	>
 >	> **Scenario:**
