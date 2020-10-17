@@ -127,7 +127,7 @@ User Stories
 >><pre><code>1. User wants to sign in
 >>2. User enters ID and password input
 >>3. User clicks on the 'sign in' button
->>4.Then user logged in and redirected to the main page </code></pre>
+>>4. Then user logged in and redirected to the main page </code></pre>
 >>
 >>**Exceptions**: 
 >><pre><code>When user enters wrong ID or password, warning alert is appeared and can't logged in</code></pre>
