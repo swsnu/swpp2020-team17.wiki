@@ -284,8 +284,7 @@ User Stories
 >	> **Exceptions:** None   
 >	> 
 >	> **Acceptance Test:**
->	> <pre><code>3. User is now watching Global posts which are recommended automatically
->	> When user clicks tag to be deleted
+>	> <pre><code>Given that User is now watching Friend's posts
 >	> When user toggles
 >	> User is watching recommended Global posts on Post page</code></pre>
 
@@ -302,10 +301,10 @@ User Stories
 >>**Trigger**: User clicks on the search tab in menu bar
 >>
 >>**Scenario**:
->><pre><code>1.Given user wants to search friend
->>2.User fills search bar with friend's name
->>3.User clicks on the 'search' icon
->>4.Then user get the friend's profile</code></pre>
+>><pre><code>1. Given user wants to search friend
+>>2. User fills search bar with friend's name
+>>3. User clicks on the 'search' icon
+>>4. Then user get the friend's profile</code></pre>
 >>
 >>**Exceptions**: 
 >><pre><code>Nothing happens if search word is empty   
@@ -329,10 +328,10 @@ User Stories
 >>**Trigger**: User search friend or click search tab in menu bar
 >>
 >>**Scenario**:
->><pre><code>1.Given user wants to add friend
->>2.User clicks on the 'add friend' icon next to the target friend
->>3.Then user add the target as the new friend
->>4.Then 'add friend' button of target disappear</code></pre>
+>><pre><code>1. Given user wants to add friend
+>>2. User clicks on the 'add friend' icon next to the target friend
+>>3. Then user add the target as the new friend
+>>4. Then 'add friend' button of target disappear</code></pre>
 >>
 >>**Exceptions**: 
 >><pre><code>None</code></pre>
@@ -353,10 +352,10 @@ User Stories
 >>**Trigger**: User clicks on the Search tab in menu bar
 >>
 >>**Scenario**:
->><pre><code>1.Given user wants to search game tag
->>2.User fills search bar with name of the game tag
->>3.User clicks on the 'search' icon
->>4.Then user get the profile of the game tag</code></pre>
+>><pre><code>1. Given user wants to search game tag
+>>2. User fills search bar with name of the game tag
+>>3. User clicks on the 'search' icon
+>>4. Then user get the profile of the game tag</code></pre>
 >>
 >>**Exceptions**: 
 >><pre><code>Nothing happens if search word is empty 
@@ -380,10 +379,10 @@ User Stories
 >>**Trigger**: User search friend or click search tab in menu bar
 >>
 >>**Scenario**:
->><pre><code>1.Given user wants to add game tag
->>2.User clicks on the 'add game tag' icon next to the target game tag
->>3.Then user add the target as the new game tag.
->>4.User see the popup message "New tag 'tag_name' added!" and list of existing game tags</code></pre>
+>><pre><code>1. Given user wants to add game tag
+>>2. User clicks on the 'add game tag' icon next to the target game tag
+>>3. Then user add the target as the new game tag.
+>>4. User see the popup message "New tag 'tag_name' added!" and list of existing game tags</code></pre>
 >>
 >>**Exceptions**: 
 >><pre><code>None</code></pre>
@@ -407,10 +406,10 @@ User Stories
 >>The user must be joined in chat room</code></pre>
 >>
 >>**Scenario**:
->><pre><code>1.Given user wants to chat with other members
->>2.User writes a message in the chat input
->>3.User clicks on the 'send' button
->>4.Then all of the members in the chat room should see the message in the chat box</code></pre>
+>><pre><code>1. Given user wants to chat with other members
+>>2. User writes a message in the chat input
+>>3. User clicks on the 'send' button
+>>4. Then all of the members in the chat room should see the message in the chat box</code></pre>
 >>
 >>**Exceptions**:
 >><pre><code>Send button is disabled if chat input is empty</code></pre>
@@ -435,10 +434,10 @@ User Stories
 >>The user must have friend not joined in the chat room and online</code></pre>
 >>
 >>**Scenario**:
->><pre><code>1.Given user wants to invite other friend to the chat room
->>2.User clicks on the 'invite' button
->>3.User choices target friend in the friends list and clicks on the friend's nickname
->>4.Then the target friend is invited to the chat room</code></pre>
+>><pre><code>1. Given user wants to invite other friend to the chat room
+>>2. User clicks on the 'invite' button
+>>3. User choices target friend in the friends list and clicks on the friend's nickname
+>>4. Then the target friend is invited to the chat room</code></pre>
 >>
 >>**Exceptions**:
 >><pre><code>Give alert if there is no online friend not joined in the chat room</code></pre>
@@ -462,9 +461,9 @@ User Stories
 >>There should be other member who is not friend in the chat room</code></pre>
 >>
 >>**Scenario**:
->><pre><code>1.Given user wants to add other member in the chat room to friend
->>2.User clicks on the 'add friend' button next to the target member
->>3.Then the target member is added to friend</code></pre>
+>><pre><code>1. Given user wants to add other member in the chat room to friend
+>>2. User clicks on the 'add friend' button next to the target member
+>>3. Then the target member is added to friend</code></pre>
 >>
 >>**Exceptions**:
 >><pre><code>'add friend' button is disabled if all of members in the chat room is already friend</code></pre>
@@ -486,10 +485,10 @@ User Stories
 >>The user must be the host of the chat room</code></pre>
 >>
 >>**Scenario**:
->><pre><code>1.Given user is the host of the chat room not opened to the public
->>2.User wants to open the chat room to the public
->>3.User toggle switch 'open to everyone' on
->>4.Other users not joined in chat room can see the user's chat room</code></pre>
+>><pre><code>1. Given user is the host of the chat room not opened to the public
+>>2. User wants to open the chat room to the public
+>>3. User toggle switch 'open to everyone' on
+>>4. Other users not joined in chat room can see the user's chat room</code></pre>
 >>
 >>**Exceptions**:
 >><pre><code>'open to everyone' switch is disabled if the user isn't host of the room</code></pre>
@@ -511,9 +510,9 @@ User Stories
 >>The user must be joined in chat room</code></pre>
 >>
 >>**Scenario**:
->><pre><code>1.User wants to exit the chat room
->>2.User clicks on the 'exit' button
->>3.Other users not joined in chat room can see the user's chat room</code></pre>
+>><pre><code>1. User wants to exit the chat room
+>>2. User clicks on the 'exit' button
+>>3. Other users not joined in chat room can see the user's chat room</code></pre>
 >>
 >>**Exceptions**:
 >><pre><code>If the user is host of the room, another member of the chat room who joined right after the user be the host</code></pre>
