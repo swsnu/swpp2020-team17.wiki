@@ -308,7 +308,8 @@ User Stories
 >>4.Then user get the friend's profile</code></pre>
 >>
 >>**Exceptions**: 
->><pre><code>Nothing happens if search word is empty Show nothing if there is no result</code></pre>
+>><pre><code>Nothing happens if search word is empty   
+>>Show nothing if there is no result</code></pre>
 >>
 >>**Acceptance Test**: 
 >><pre><code>Given that the user types name in the 'search bar' input 
