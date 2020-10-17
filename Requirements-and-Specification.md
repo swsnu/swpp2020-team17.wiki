@@ -61,7 +61,7 @@ User Stories
 
 ### Common Features
 > **Story 1**
->	> **Feature:** User wants to watch posts only with clicked(enabled?) tags
+>	> **Feature:** User wants to watch posts only with clicked tags
 >	>
 >	> **Actors:** Any users   
 >	>
