@@ -3,47 +3,43 @@ Document Revision History
 Rev 1.0 2020-10-27 - initial version
 - 1.0 : initial version
 
+# System Architecture
 
-### Members
-곽혜선,  송영우,  이동주,  정해선
+## Model
 
-## System Architecture
+## View
 
-### Model
+## Controller
 
-### View
+# Design Details
 
-### Controller
+## Frontend Design
 
-## Design Details
+## Frontend Components
 
-### Frontend Design
+## Frontend Algorithms
 
-### Frontend Components
+## Frontend Relations
 
-### Frontend Algorithms
+## Backend Design
 
-### Frontend Relations
+# Implementation Plan
 
-### Backend Design
+# Testing Plan
 
-## Implementation Plan
-
-## Testing Plan
-
-### Unit Testing
+## Unit Testing
 All of components and modules should be tested automatically. We would test them with following tools in each sprint. Expected value of the code coverage is 90%.
 
 React : Jest
 Django : Python unit test
 
-### Functional Testing
+## Functional Testing
 All of APIs should be tested automatically. In sprint 3, we would test APIs about authentication and posting. In sprint 4, we would test APIs about room and 'ShallWe'. We would test them with following tools.
 
 React : Jest
 Django : Python unit Test
 
-### Acceptance & Integration Testing
+## Acceptance & Integration Testing
 Acceptance testing and integration testing would be done after implementation. Cucumber tests user stories automatically, so we would use it in sprint 5. We wrote user stories in sprint 1. we would use Trevis CI for Integration testing.
 
 Acceptance Testing : Cucumber
