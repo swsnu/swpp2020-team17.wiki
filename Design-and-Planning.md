@@ -1,5 +1,3 @@
-# Design and Planning
-
 Document Revision History
 ---
 Rev 1.0 2020-10-27 - initial version
