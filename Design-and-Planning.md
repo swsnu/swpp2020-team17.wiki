@@ -153,6 +153,8 @@ The functionality and the requirement for each page are as follows:
 The implementation plan gives the description of programming tasks divided by sprints and members. As all user stories are based on the corresponding pages, the plan is described based on pages as well. 
 The pages are already divided considering dependencies in the UI: ‘Login’, ‘Posts’, ‘Lobby’, ‘Search’ and ‘MyPage’. We will develop ‘Login’ part in sprint 2 which uses Discord API. Then in sprint 3,’Posts’, ’Search’, and ‘MyPage’ part, mainly functioning as SNS service, will be developed. In sprint 4, ‘Lobby’ part that gathers gamers will be developed. Finally, we will focus machine learning for recommender system in sprint 5.
 
+<img width="840" alt="스크린샷 2020-10-27 오전 5 13 16" src="https://user-images.githubusercontent.com/60940673/97223459-22124500-1813-11eb-8c79-ca33fbef5aac.png">
+
 # Testing Plan
 
 
