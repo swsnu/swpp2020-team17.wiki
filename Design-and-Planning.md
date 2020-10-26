@@ -71,9 +71,9 @@ The functionality and the requirement for each page are as follows:
 
 
 3) Invite Friend Pop-up
-* 
-
-
+* There are 'Invite' buttons for each friend.
+  * 'Invite' button is disabled if a friend is logged-out.
+  * If the user clicks the buttons, invitation is sent to him/her.
 
 
 4. Search Part
