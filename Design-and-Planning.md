@@ -4,6 +4,10 @@ Rev 1.0 2020-10-27 - initial version
 - 1.0 : initial version
 
 # System Architecture
+Here is MVC pattern of 'ShallWeGame'.
+![VMC](https://user-images.githubusercontent.com/26455280/97210932-a52a9f80-1801-11eb-8778-d3d7bc1c63d2.PNG)
+
+We have 13 views and 5 models.
 
 ## Model
 
