@@ -20,102 +20,103 @@ The functionality and the requirement for each page are as follows:
 
 1. Login Part
 1) Login Page (‘/login‘)
-- If the user clicks ‘Login with Discord’ button, login is handled by Discord API.
-- If the user is new, get user info(‘username’ and ‘profile image’) from Discord account.
+* If the user clicks ‘Login with Discord’ button, login is handled by Discord API.
+* If the user is new, get user info(‘username’ and ‘profile image’) from Discord account.
 
 
 2. Posts Part
 1) Posts Page (‘/‘)
-- Show posts with chosen game tags
-- If the user has no tag, “Search Your Game Tag” is shown.
-- If the user sets ‘See Friend’s Posts’ toggle, show friends’ posts, and if not, show recommended posts.
-- Post has ‘shallWe’, ’like’, ‘comment’ buttons.
-- If the user is in a room, ‘shallWe’ button is disabled.
-- If the user clicks ‘shallWe’ button, the author of the post receives shallWe.
-- If the user clicks ‘like’ button, the number of likes of the post increments by 1.
-- If the user clicks ‘comment’ button, shows Comment pop-up.
-- If the user clicks ‘profile image’ of the author, redirect to UserPage of the author.
+* Show posts with chosen game tags
+  * If the user has no tag, “Search Your Game Tag” is shown.
+* If the user sets ‘See Friend’s Posts’ toggle, show friends’ posts, and if not, show recommended posts.
+* Post has ‘shallWe’, ’like’, ‘comment’ buttons.
+  * If the user is in a room, ‘shallWe’ button is disabled.
+  * If the user clicks ‘shallWe’ button, the author of the post receives shallWe.
+  * If the user clicks ‘like’ button, the number of likes of the post increments by 1.
+  * If the user clicks ‘comment’ button, shows Comment pop-up.
+  * If the user clicks ‘profile image’ of the author, redirect to UserPage of the author.
+
 2) Comment Pop-up
-- Show comments of certain post.
-- Get ‘comment’ as user input.
-- If user clicks ‘submit’, comment is saved.
+* Show comments of certain post.
+* Get ‘comment’ as user input.
+* If user clicks ‘submit’, comment is saved.
 
 
 3. Lobby Part
 1) Lobby Page (‘/lobby’)
-- Show shallWe’s, and rooms with chosen game tags
-- If the user clicks ‘Create New Room’ button, show CreateRoom pop-up.
-- The list of shallWe’s are shown above the list of rooms.
-- ShallWe has ‘Sure’ and ‘Sorry’ button. 
-- ‘Sure’ button is disabled when the user is already in a room.
-- If the user clicks ‘Sure’ button, redirect to the room.
-- If the user clicks ‘Sorry’ button, the shallWe disappears.
-- Room has ‘Join’ button.
-- ‘Join’ button is disabled when the user is already in a room.
-- If the user clicks ‘Join’ button, redirect to the room.
+* Show shallWe’s, and rooms with chosen game tags
+* If the user clicks ‘Create New Room’ button, show CreateRoom pop-up.
+* The list of shallWe’s are shown above the list of rooms.
+  * ShallWe has ‘Sure’ and ‘Sorry’ button. 
+    * ‘Sure’ button is disabled when the user is already in a room.
+    * If the user clicks ‘Sure’ button, redirect to the room.
+    * If the user clicks ‘Sorry’ button, the shallWe disappears.
+  * Room has ‘Join’ button.
+    * ‘Join’ button is disabled when the user is already in a room.
+    * If the user clicks ‘Join’ button, redirect to the room.
 
 2) Create New Room Pop-up
-- Get ‘chatroom name’, ‘tag’, ‘max personnel’  as user input.
-- If the user clicks ‘Create’ button, new chatroom is created and redirect to the chatroom.
+* Get ‘chatroom name’, ‘tag’, ‘max personnel’  as user input.
+* If the user clicks ‘Create’ button, new chatroom is created and redirect to the chatroom.
 
 3) Chatroom Page (‘/lobby/:id’)
-- Members are listed in left. 
-- If the user clicks ‘follow’ button of a member, he/she is added as friend.
-- If the user clicks ‘invite’ button, show Invite pop-up.
-- Members can chat in this page.
-- If the user clicks ‘Discord’ button, discord link of the room is copied.
-- Host of the room can set ‘global’ toggle, ‘chatroom name’ and ‘max personnel’.
-- If ‘Global’ toggle is set, the room is shown in lobby.
-- If the user clicks ‘chatroom name’, show Create New Room pop-up so that the user can edit ‘chatroom name’ and ‘max personnel’.
+* Members are listed in left. 
+  * If the user clicks ‘follow’ button of a member, he/she is added as friend.
+  * If the user clicks ‘invite’ button, show Invite pop-up.
+* Members can chat in this page.
+* If the user clicks ‘Discord’ button, discord link of the room is copied.
+* Host of the room can set ‘global’ toggle, ‘chatroom name’ and ‘max personnel’.
+  * If ‘Global’ toggle is set, the room is shown in lobby.
+  * If the user clicks ‘chatroom name’, show Create New Room pop-up so that the user can edit ‘chatroom name’ and ‘max personnel’.
 
 
 3) Invite Friend Pop-up
-- 
+* 
 
 
 
 
 4. Search Part
 1) Search Page (‘/search’)
-- Search games or users
-- If the user clicks ‘search’ button, show list of searched games and users by getting ‘searched text’ as user input.
-- Searched game has ‘delete’ button if the user has corresponding tag, and has ‘add’ button if not.
-- Searched user has ‘unfollow’ button if he/she is a friend of the user, and has ’follow’ button if not.
-- If the user clicks ‘profile image’ of searched user, redirect to UserPage of searched user.
+* Search games or users
+* If the user clicks ‘search’ button, show list of searched games and users by getting ‘searched text’ as user input.
+  * Searched game has ‘delete’ button if the user has corresponding tag, and has ‘add’ button if not.
+  * Searched user has ‘unfollow’ button if he/she is a friend of the user, and has ’follow’ button if not.
+  * If the user clicks ‘profile image’ of searched user, redirect to UserPage of searched user.
 
 2) User Page (‘/user/:id’)
-- Show his/her profile with introduction and posts with chosen game tags.
-- If the user clicks a post, shows ViewSelectedPost pop-up.
-- If the user clicks ‘follow’ button, he/she is added to the user’s friend.
-- If the user clicks ‘shallWe’ button, shallWe is sent to him/her.
+* Show his/her profile with introduction and posts with chosen game tags.
+* If the user clicks a post, shows ViewSelectedPost pop-up.
+* If the user clicks ‘follow’ button, he/she is added to the user’s friend.
+* If the user clicks ‘shallWe’ button, shallWe is sent to him/her.
 
 3) ViewSelectedPost Pop-up in User Page
-- Show details of certain post
-- Function as same as post in Posts page.
+* Show details of certain post
+* Function as same as post in Posts page.
 
 
 5. MyPage Part
 1) My Page (‘/user/:id’)
-- Show my profile, friend list, and my posts with chosen game tags.
-- If the user clicks a post, shows ViewSelectedPost pop-up.
-- If the user clicks ‘setting’ button, redirect to Setting page.
-- If the user clicks ‘Create Post’ button, redirect to CreatePost page.
+* Show my profile, friend list, and my posts with chosen game tags.
+* If the user clicks a post, shows ViewSelectedPost pop-up.
+* If the user clicks ‘setting’ button, redirect to Setting page.
+* If the user clicks ‘Create Post’ button, redirect to CreatePost page.
 
 2) ViewSelectedPost Pop-up in My Page
-- Show details of certain post
-- Function similarly as post in Posts page, but no ‘shallWe’ button.
-- Instead, it has ‘edit’ and ‘delete’ button.
-- If the user clicks ‘edit’ button, redirect to CreatePost page.
-- If the user clicks ‘delete’ button, the post is deleted.
+* Show details of certain post
+* Function similarly as post in Posts page, but no ‘shallWe’ button.
+  * Instead, it has ‘edit’ and ‘delete’ button.
+  * If the user clicks ‘edit’ button, redirect to CreatePost page.
+  * If the user clicks ‘delete’ button, the post is deleted.
 
 3) CreatePost Page (‘/user/:id/create’)
-- Get game tag, image, and text as user inputs.
-- If the user clicks ‘submit’ button, new post is created. 
+* Get game tag, image, and text as user inputs.
+* If the user clicks ‘submit’ button, new post is created. 
 
 4) Setting Page (‘/user/:id/setting’)
-- Information of the user(‘profile image’, ’username’, ‘tag’s) are shown as placeholders.
-- If the user clicks ‘Save’ button, update user info by getting user inputs.
-- If the user unset ‘Receive shallWe’ toggle, the user does not receive shallWe’s.
+* Information of the user(‘profile image’, ’username’, ‘tag’s) are shown as placeholders.
+* If the user clicks ‘Save’ button, update user info by getting user inputs.
+* If the user unset ‘Receive shallWe’ toggle, the user does not receive shallWe’s.
 
 ## Controller
 
