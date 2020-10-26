@@ -15,11 +15,11 @@ Rev 1.0 2020-10-27 - initial version
 
 ## Frontend Design
 
-## Frontend Components
+### Frontend Components
 
-## Frontend Algorithms
+### Frontend Algorithms
 
-## Frontend Relations
+### Frontend Relations
 
 ## Backend Design
 
