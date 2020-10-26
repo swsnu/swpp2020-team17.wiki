@@ -10,6 +10,22 @@ Here is MVC pattern of 'ShallWeGame'.
 We have 13 views and 5 models.
 
 ## Model
+Here is E-R (Entity Relationship) diagram for model design.
+
+![er diagram](https://user-images.githubusercontent.com/26455280/97217391-8da3e480-180a-11eb-85be-906a4a7bc9fa.PNG)
+
+Rectangle represents entity sets, diamond represents relationship sets, and numbers on line represent cardinality constraints (min...max). Rectangle includes attributes inside, and underlined attributes are primary key.
+
+We would make all of users to set up tag right after sign up, but there is a moment that user doesn't have any tag. So, we set the number of minimum tag user have to 0, not 1.
+
+---
+
+Here is relation schema diagram on E-R diagram. It would be used by the structures of Django models. Methods in lower box are core methods of each model.
+
+![schema](https://user-images.githubusercontent.com/26455280/97217558-d2c81680-180a-11eb-845c-2cc8217c2caf.PNG)
+
+
+Rectangle represents relation schema. Schema attributes are in the upper box, and core methods are in the lower box. Underlined attributes are primary key, and arrowed attributes are foreign key.
 
 ## View
 The user interface for view design is shown below.
