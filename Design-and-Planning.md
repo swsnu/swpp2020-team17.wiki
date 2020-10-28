@@ -152,9 +152,11 @@ The functionality and the requirement for each page are as follows:
 # Implementation Plan
 The implementation plan gives the description of programming tasks divided by sprints and members. As all user stories are based on the corresponding pages, the plan is described based on pages as well. 
 The pages are already divided considering dependencies in the UI: ‘Login’, ‘Posts’, ‘Lobby’, ‘Search’ and ‘MyPage’. We will develop ‘Login’ part in sprint 2 which uses Discord API. Then in sprint 3,’Posts’, ’Search’, and ‘MyPage’ part, mainly functioning as SNS service, will be developed. Finally, in sprint 4, ‘Lobby’ part that is related to chatroom will be developed.
+
 ![plan](https://user-images.githubusercontent.com/60940673/97444812-e80a8580-196f-11eb-89a7-2475b21f5864.png)
 
 The implementation plan is specified by features as below. The estimated difficulty and time of plan are also indicated.
+
 ![development plan](https://user-images.githubusercontent.com/60940673/97445106-3ddf2d80-1970-11eb-85b4-ee96d9631721.png)
 
 # Testing Plan
