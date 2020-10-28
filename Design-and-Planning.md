@@ -159,17 +159,17 @@ The pages are already divided considering dependencies in the UI: ‘Login’, �
 ## Unit Testing
 All of components and modules should be tested automatically. We would test them with following tools in each sprint. Expected value of the code coverage is 90%.
 
-React : Jest
+React : Jest   
 Django : Python unit test
 
 ## Functional Testing
 All APIs should be tested automatically. In sprint 3, we would test APIs about authentication and posting. In sprint 4, we would test APIs about room and 'shallWe'. We would test them with following tools.
 
-React : Jest
+React : Jest   
 Django : Python unit Test
 
 ## Acceptance & Integration Testing
 Acceptance and integration testing would be done after implementation. In sprint 5, we would use Cucumber for acceptance testing with user stories in sprint 1. Also, we would use Trevis CI for Integration testing.
 
-Acceptance Testing : Cucumber
+Acceptance Testing : Cucumber   
 Integration Testing : Trevis CI
