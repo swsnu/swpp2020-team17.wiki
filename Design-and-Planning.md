@@ -28,7 +28,7 @@ Rectangle represents relation schema. Schema attributes are in the upper box, an
 
 ## View
 The user interface for view design is shown below.
-![View](blob:https://whimsical.com/145e29ce-043c-4b55-84be-da72e17593ce)
+![View](https://whimsical.com/145e29ce-043c-4b55-84be-da72e17593ce)
 
 
 The functionality and the requirement for each page are as follows:
