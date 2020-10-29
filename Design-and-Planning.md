@@ -134,6 +134,7 @@ The functionality and the requirement for each page are as follows:
 * If the user unset ‘Receive shallWe’ toggle, the user does not receive shallWe’s.
 
 ## Controller
+![controller](https://user-images.githubusercontent.com/60940673/97517107-f3919700-19d7-11eb-87c8-f6f81459f58c.png)
 
 # Design Details
 
@@ -152,6 +153,7 @@ The functionality and the requirement for each page are as follows:
 <img width="529" alt="relation" src="https://user-images.githubusercontent.com/60940673/97445832-045af200-1971-11eb-8d6d-65c4a605dc18.png">
 
 ## Backend Design
+<img width="861" alt="backend" src="https://user-images.githubusercontent.com/60940673/97517112-f55b5a80-19d7-11eb-8ee9-3408491f6616.png">
 
 
 # Implementation Plan
