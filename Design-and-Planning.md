@@ -164,7 +164,7 @@ The pages are already divided considering dependencies in the UI: ‘Login’, �
 
 The implementation plan is specified by features as below. The estimated difficulty and time of plan are also indicated.
 
-![development plan](https://user-images.githubusercontent.com/60940673/97445106-3ddf2d80-1970-11eb-85b4-ee96d9631721.png)
+<img width="959" alt="스크린샷 2020-10-31 오전 12 30 45" src="https://user-images.githubusercontent.com/60940673/97724574-6ef66400-1b10-11eb-8af8-fefd35ad1e73.png">
 
 # Testing Plan
 
