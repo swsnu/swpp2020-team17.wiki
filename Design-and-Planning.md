@@ -195,8 +195,8 @@ The functionality and the requirement for each page are as follows:
 - onClickInvite(): Selected friend will get invitation to enter recent chatroom.
 - onClickSendButton(): If message input is not blank, the content will be sent to Chat log.
 - onClickRoomInfo(): Host can change chatroom name, game tag, maximum number of users through the ‘Room Information’ pop up.
-
-
+   
+   
 #### Components
 
 1. MenuBar   
