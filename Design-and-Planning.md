@@ -215,12 +215,12 @@ Conatiners are based on ‘Page’ unit of our service, where the components are
 - onClickPostButton(): Redirect to Post page.
 - onClickLobbyButton(): Redirect to Lobby page.
 - onClickSearchButton(): Redirect to Search page.
-onClickMyPageButton(): Redirect to Mypage page.
+- onClickMyPageButton(): Redirect to Mypage page.
 
 2. Profile   
 onClickSetting(): Redirect to Setting page.
 
-3. PostInPost   
+3. MainPost   
 - onSendShallWe(): Send 'ShallWe' to author of the post.
 - onClickLike(): increase likes of the post.
 - onClickComment(content: string): Make new comment. Disabled if content is empty.
@@ -248,42 +248,6 @@ onClickSetting(): Redirect to Setting page.
 - onClickEdit(): Change content of selected comment.
 - onClickDelete(): Delete selected commentcomponents.
 
-1. MenuBar
-- onClickPostButton(): Redirect to Post page.
-- onClickLobbyButton(): Redirect to Lobby page.
-- onClickSearchButton(): Redirect to Search page.
-- onClickMyPageButton(): Redirect to Mypage page.
-
-2. Profile
-- onClickSetting(): Redirect to Setting page.
-
-3. PostInPost
-- onSendShallWe(): Send 'ShallWe' to author of the post.
-- onClickLike(): increase likes of the post.
-- onClickComment(content: string): Make new comment. Disabled if content is empty.
-
-4. User
-- onClickProfileImage(): Redirect to Userpage page of the selected user.
-
-5. PostInUserPage
-- onClickEdit(): Redirect to CreatePost page of the selected post.
-- onClickDelete(): Delete selected post.
-- onClickComment(): Pop up comments list.
-
-6. PostInGrid
-- onClickImage(): Pop up selected post.
-
-7. Tag
-- onToggleTag(): Toggle state of selected tag.
-
-8. RoomInfo
-- onChangeTag(): Select tag of the room.
-- onChangeMaxUserNum(): Select maximum number of users in the room.
-- onClickCreateNewRoom(): Make new Chatroom and redirect to the Chatroom page.
-
-9. Comment
-- onClickEdit(): Change content of selected comment.
-- onClickDelete(): Delete selected comment.
 
 ### Frontend Relations
 <img width="525" alt="relation" src="https://user-images.githubusercontent.com/34087946/97771110-10b39a80-1b7d-11eb-8e90-2a795c45ca0d.png">
