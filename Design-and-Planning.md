@@ -142,8 +142,9 @@ Left side is the view part(frontend) and right side is model part(backend). Left
 
 ## Frontend Design
 
-  Here is frontend containers and components. The attributes and the methods of each container and component are listed in each box.   
-  Conatiners are based on ‘Page’ unit of our service, where the components are composed of sub-components, main-components(which consists sub-components), independent components(which has no relationship with other components), and Popup Components(overlaps with other components described before).
+Here is frontend containers and components.   
+The attributes and the methods of each container and component are listed in each box.   
+Conatiners are based on ‘Page’ unit of our service, where the components are composed of sub-components, main-components(which consists sub-components), independent components(which has no relationship with other components), and Popup Components(overlaps with other components described before).
 
 ### Frontend Components
 <img width="498" alt="container" src="https://user-images.githubusercontent.com/60940673/97445700-e68d8d00-1970-11eb-998a-674c91f25416.png">
