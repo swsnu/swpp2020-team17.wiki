@@ -149,82 +149,88 @@ The functionality and the requirement for each page are as follows:
 
 ### Frontend Algorithms
 
-Containers
+####Containers
 
-Login
+1. Login   
 onClickLogInButton(): Redirect to ‘Discord’ and authenticate user
 
-MyPage
+2. MyPage   
 onClickPost() : Show all the details of selected post in pop-up form. → Call backend api 
 onClickCreatePost() : Redirect to CreatePost page
 onClickTag() : Toggle the selected tag ( display posts filtered by selected tags )
 
-Setting
+3. Setting   
 onClickSave(profileImage : image, username : string, tags : int) : Save changed information about user.
 
-Post
+4. Post   
 onTogglePostType() :  Toggle whether to watch recommended global posts or only friend’s posts
 
-Search
+5. Search   
 onClickSearch(keyword : string) : Search and show the result of users and tags objects with the keyword in their name
 onClickAddTag() : Add selected tag to taglist of user. Added tags are shown as toggle type buttons on My Page, User Page, Post Page and Lobby.
 onClickDeleteTag() : Delete selected tag from taglist of user.
 onClickFollowUser() : Add selected user to userlist of user.
 onClickUnfollowUser() : Delete selected user from userlist of user.
 
-Lobby
+6. Lobby   
 onClickCreateNewRoom() : Create new chatroom and redirect to it with user in it.
 onToggleTag() : Toggle the clicked tag. Chatrooms with selected tags are shown to the user.
 onClickJoin() : Redirect to selected chatroom.
 onClickSure() : By answering yes to shallWe, user redirects to selected chatroom.
 onClickSorry() : By rejecting the shallWe, the chatroom disappears from the chatroom list. 
 
-CreatePost
+7. CreatePost   
 onClickCreatePost(image: image, content: content, tags: int) : Create new post and redirects to MyPage.
 onClickBack() : Alert user to decide whether to go back to MyPage. If user answers yes, redirects to MyPage. 
 
 
-UserPage
+8. UserPage   
 onClickFollowUser() : Add selected user to userlist of user.
 onClickUnfollowUser() : Delete selected user from userlist of user.
 onClickUserPost() : Pop up the selected post with details.
 onClickBack() : Redirects to the page where user entered recent UserPage.
 
-Chatroom
+9. Chatroom   
 onToggleGlobal(): If toggled as Global, recent chatroom will be visible to everyone.
 onClickInvite(): Selected friend will get invitation to enter recent chatroom.
 onClickSendButton(): If message input is not blank, the content will be sent to Chat log.
 onClickRoomInfo(): Host can change chatroom name, game tag, maximum number of users through the ‘Room Information’ pop up.
 
-components
-1. MenuBar
+#### Components
+1. MenuBar   
 - onClickPostButton(): Redirect to Post page.
 - onClickLobbyButton(): Redirect to Lobby page.
 - onClickSearchButton(): Redirect to Search page.
 onClickMyPageButton(): Redirect to Mypage page.
 
-2. Profile
+2. Profile   
 onClickSetting(): Redirect to Setting page.
 
-3. PostInPost
+3. PostInPost   
 - onSendShallWe(): Send 'ShallWe' to author of the post.
 - onClickLike(): increase likes of the post.
 - onClickComment(content: string): Make new comment. Disabled if content is empty.
-4. User
+
+4. User   
 - onClickProfileImage(): Redirect to Userpage page of the selected user.
-5. PostInUserPage
+
+5. PostInUserPage   
 - onClickEdit(): Redirect to CreatePost page of the selected post.
 - onClickDelete(): Delete selected post.
 - onClickComment(): Pop up comments list.
-6. PostInGrid
+
+6. PostInGrid   
 - onClickImage(): Pop up selected post.
-7. Tag
+
+7. Tag    
 - onToggleTag(): Toggle state of selected tag.
-8. RoomInfo
+
+8. RoomInfo   
 - onChangeTag(): Select tag of the room.
 - onChangeMaxUserNum(): Select maximum number of users in the room.
 - onClickCreateNewRoom(): Make new Chatroom and redirect to the Chatroom page.
-9. Comment
+
+9. Comment   
 - onClickEdit(): Change content of selected comment.
 - onClickDelete(): Delete selected commentcomponents
 1. MenuBar
