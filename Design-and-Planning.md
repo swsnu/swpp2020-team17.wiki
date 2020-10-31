@@ -3,12 +3,16 @@ Rev 1.0 2020-10-27 - initial version
 - 1.0 : initial version
 
 # System Architecture
-Here is MVC pattern of 'ShallWeGame'.
+## Bird's eye view
+![birds-eye](https://user-images.githubusercontent.com/28827932/97774447-32bc1580-1b9b-11eb-806c-c58ad4eae6ec.png)
+
+
+## MVC pattern
 ![VMC](https://user-images.githubusercontent.com/26455280/97210932-a52a9f80-1801-11eb-8778-d3d7bc1c63d2.PNG)
 
 We have 13 views and 5 models.
 
-## Model
+### Model
 Here is E-R (Entity Relationship) diagram for model design.
 
 ![er diagram](https://user-images.githubusercontent.com/26455280/97217391-8da3e480-180a-11eb-85be-906a4a7bc9fa.PNG)
@@ -26,20 +30,20 @@ Here is relation schema diagram on E-R diagram. It would be used by the structur
 
 Rectangle represents relation schema. Schema attributes are in the upper box, and core methods are in the lower box. Underlined attributes are primary key, and arrowed attributes are foreign key.
 
-## View
+### View
 The user interface for view design is shown below.
 ![Frontend_2x](https://user-images.githubusercontent.com/28827932/97512174-38afcc00-19cc-11eb-8bd0-d7fedd436341.png)
 
 
 The functionality and the requirement for each page are as follows:
 
-### Login Part
+#### Login Part
 1. Login Page (‘/login‘)
 * If the user clicks ‘Login with Discord’ button, login is handled by Discord API.
 * If the user is new, get user info(‘username’ and ‘profile image’) from Discord account.
 
 
-### Posts Part
+#### Posts Part
 2. Posts Page (‘/‘)
 * Show posts with chosen game tags
   * If the user has no tag, “Search Your Game Tag” is shown.
@@ -57,7 +61,7 @@ The functionality and the requirement for each page are as follows:
 * If user clicks ‘submit’, comment is saved.
 
 
-### Lobby Part
+#### Lobby Part
 4. Lobby Page (‘/lobby’)
 * Show shallWe’s, and rooms with chosen game tags
 * If the user clicks ‘Create New Room’ button, show CreateRoom pop-up.
@@ -91,7 +95,7 @@ The functionality and the requirement for each page are as follows:
   * If the user clicks the buttons, invitation is sent to him/her.
 
 
-### Search Part
+#### Search Part
 8. Search Page (‘/search’)
 * Search games or users
 * If the user clicks ‘search’ button, show list of searched games and users by getting ‘searched text’ as user input.
@@ -110,7 +114,7 @@ The functionality and the requirement for each page are as follows:
 * Function as same as post in Posts page.
 
 
-### MyPage Part
+#### MyPage Part
 11. My Page (‘/user/:id’)
 * Show my profile, friend list, and my posts with chosen game tags.
 * If the user clicks a post, shows ViewSelectedPost pop-up.
@@ -133,7 +137,7 @@ The functionality and the requirement for each page are as follows:
 * If the user clicks ‘Save’ button, update user info by getting user inputs.
 * If the user unset ‘Receive shallWe’ toggle, the user does not receive shallWe’s.
 
-## Controller
+### Controller
 ![controller](https://user-images.githubusercontent.com/60940673/97517107-f3919700-19d7-11eb-87c8-f6f81459f58c.png)
 
 Left side is the view part(frontend) and right side is model part(backend). Left-to-right arrow describes API and JSON requests with user inputs from the view, and right-to-left arrow describes API and JSON responses with data from the model.   
