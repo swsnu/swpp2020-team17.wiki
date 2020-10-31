@@ -4,7 +4,7 @@
 Rev. 1.1 2020-10-17 - Revised in format
 * 1.0 : Initial version
 * 1.1 : Revised in format
-* 1.2 : UserStory1(signin) Revised
+* 1.2 : UI & UserStory1(signin) Revised
 
 ## Project Abstract
 **shallWeGame** provides a neat and efficient platform for gamers to share daily game routines. Users can freely show their identities as an active playing gamer by posting their game lives. Also, they can look for other gamers to play with, see posts about games they like, or that their followers have posted. In **shallWeGame**, users can send 'shallWe' privately to whom they hope to play with through posts. We expect our service to be a platform that users actively communicate with other gamers on specific games they like, and easily accessible to those who are interested in games.
@@ -53,7 +53,7 @@ To sum up, **shallWeGame** is distinct from the existing services by the followi
 
 
 ## User Interface Requirements
-![screensh](images/wireframe@2x_201016.png)
+![Frontend_2x](https://user-images.githubusercontent.com/28827932/97512174-38afcc00-19cc-11eb-8bd0-d7fedd436341.png)
 
 ## User Stories
 ### Common Features
