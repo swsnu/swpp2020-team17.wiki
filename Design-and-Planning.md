@@ -149,52 +149,52 @@ The functionality and the requirement for each page are as follows:
 
 ### Frontend Algorithms
 
-####Containers
+#### Containers    
 
 1. Login   
-onClickLogInButton(): Redirect to ‘Discord’ and authenticate user
+- onClickLogInButton(): Redirect to ‘Discord’ and authenticate user
 
 2. MyPage   
-onClickPost() : Show all the details of selected post in pop-up form. → Call backend api 
-onClickCreatePost() : Redirect to CreatePost page
-onClickTag() : Toggle the selected tag ( display posts filtered by selected tags )
+- onClickPost() : Show all the details of selected post in pop-up form. → Call backend api 
+- onClickCreatePost() : Redirect to CreatePost page
+- onClickTag() : Toggle the selected tag ( display posts filtered by selected tags )
 
 3. Setting   
-onClickSave(profileImage : image, username : string, tags : int) : Save changed information about user.
+- onClickSave(profileImage : image, username : string, tags : int) : Save changed - information about user.
 
 4. Post   
-onTogglePostType() :  Toggle whether to watch recommended global posts or only friend’s posts
+- onTogglePostType() :  Toggle whether to watch recommended global posts or only friend’s posts
 
 5. Search   
-onClickSearch(keyword : string) : Search and show the result of users and tags objects with the keyword in their name
-onClickAddTag() : Add selected tag to taglist of user. Added tags are shown as toggle type buttons on My Page, User Page, Post Page and Lobby.
-onClickDeleteTag() : Delete selected tag from taglist of user.
-onClickFollowUser() : Add selected user to userlist of user.
-onClickUnfollowUser() : Delete selected user from userlist of user.
+- onClickSearch(keyword : string) : Search and show the result of users and tags objects with the keyword in their name
+- onClickAddTag() : Add selected tag to taglist of user. Added tags are shown as toggle type buttons on My Page, User Page, Post Page and Lobby.
+- onClickDeleteTag() : Delete selected tag from taglist of user.
+- onClickFollowUser() : Add selected user to userlist of user.
+- onClickUnfollowUser() : Delete selected user from userlist of user.
 
 6. Lobby   
-onClickCreateNewRoom() : Create new chatroom and redirect to it with user in it.
-onToggleTag() : Toggle the clicked tag. Chatrooms with selected tags are shown to the user.
-onClickJoin() : Redirect to selected chatroom.
-onClickSure() : By answering yes to shallWe, user redirects to selected chatroom.
-onClickSorry() : By rejecting the shallWe, the chatroom disappears from the chatroom list. 
+- onClickCreateNewRoom() : Create new chatroom and redirect to it with user in it.
+- onToggleTag() : Toggle the clicked tag. Chatrooms with selected tags are shown to the user.
+- onClickJoin() : Redirect to selected chatroom.
+- onClickSure() : By answering yes to shallWe, user redirects to selected chatroom.
+- onClickSorry() : By rejecting the shallWe, the chatroom disappears from the chatroom list. 
 
 7. CreatePost   
-onClickCreatePost(image: image, content: content, tags: int) : Create new post and redirects to MyPage.
-onClickBack() : Alert user to decide whether to go back to MyPage. If user answers yes, redirects to MyPage. 
+- onClickCreatePost(image: image, content: content, tags: int) : Create new post and redirects to MyPage.
+- onClickBack() : Alert user to decide whether to go back to MyPage. If user answers yes, redirects to MyPage. 
 
 
 8. UserPage   
-onClickFollowUser() : Add selected user to userlist of user.
-onClickUnfollowUser() : Delete selected user from userlist of user.
-onClickUserPost() : Pop up the selected post with details.
-onClickBack() : Redirects to the page where user entered recent UserPage.
+- onClickFollowUser() : Add selected user to userlist of user.
+- onClickUnfollowUser() : Delete selected user from userlist of user.
+- onClickUserPost() : Pop up the selected post with details.
+- onClickBack() : Redirects to the page where user entered recent UserPage.
 
 9. Chatroom   
-onToggleGlobal(): If toggled as Global, recent chatroom will be visible to everyone.
-onClickInvite(): Selected friend will get invitation to enter recent chatroom.
-onClickSendButton(): If message input is not blank, the content will be sent to Chat log.
-onClickRoomInfo(): Host can change chatroom name, game tag, maximum number of users through the ‘Room Information’ pop up.
+- onToggleGlobal(): If toggled as Global, recent chatroom will be visible to everyone.
+- onClickInvite(): Selected friend will get invitation to enter recent chatroom.
+- onClickSendButton(): If message input is not blank, the content will be sent to Chat log.
+- onClickRoomInfo(): Host can change chatroom name, game tag, maximum number of users through the ‘Room Information’ pop up.
 
 #### Components
 1. MenuBar   
