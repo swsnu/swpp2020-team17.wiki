@@ -155,7 +155,7 @@ Conatiners are based on ‘Page’ unit of our service, where the components are
 
 ### Frontend Algorithms
 
-#### Containers    
+#### [Containers]    
 
 1. Login   
 - onClickLogInButton(): Redirect to ‘Discord’ and authenticate user
@@ -203,7 +203,7 @@ Conatiners are based on ‘Page’ unit of our service, where the components are
 - onClickRoomInfo(): Host can change chatroom name, game tag, maximum number of users through the ‘Room Information’ pop up.
    
    
-#### Components
+#### [Components]
 
 1. MenuBar   
 - onClickPostButton(): Redirect to Post page.
