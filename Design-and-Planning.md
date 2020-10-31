@@ -136,9 +136,14 @@ The functionality and the requirement for each page are as follows:
 ## Controller
 ![controller](https://user-images.githubusercontent.com/60940673/97517107-f3919700-19d7-11eb-87c8-f6f81459f58c.png)
 
+Left side is the view part(frontend) and right side is model part(backend). Left-to-right arrow describes API and JSON requests with user inputs from the view, and right-to-left arrow describes API and JSON responses with data from the model.   
+
 # Design Details
 
 ## Frontend Design
+
+  Here is frontend containers and components. The attributes and the methods of each container and component are listed in each box.   
+  Conatiners are based on ‘Page’ unit of our service, where the components are composed of sub-components, main-components(which consists sub-components), independent components(which has no relationship with other components), and Popup Components(overlaps with other components described before).
 
 ### Frontend Components
 <img width="498" alt="container" src="https://user-images.githubusercontent.com/60940673/97445700-e68d8d00-1970-11eb-998a-674c91f25416.png">
@@ -277,6 +282,7 @@ onClickSetting(): Redirect to Setting page.
 <img width="525" alt="relation" src="https://user-images.githubusercontent.com/34087946/97771110-10b39a80-1b7d-11eb-8e90-2a795c45ca0d.png">
 
 ## Backend Design
+Here is detailed specifications of RESTful APIs for backend design.   
 <img width="861" alt="backend" src="https://user-images.githubusercontent.com/60940673/97517112-f55b5a80-19d7-11eb-8ee9-3408491f6616.png">
 
 
