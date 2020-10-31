@@ -143,9 +143,9 @@ The functionality and the requirement for each page are as follows:
 ### Frontend Components
 <img width="498" alt="container" src="https://user-images.githubusercontent.com/60940673/97445700-e68d8d00-1970-11eb-998a-674c91f25416.png">
 
-<img width="523" alt="component" src="https://user-images.githubusercontent.com/60940673/97445752-f3aa7c00-1970-11eb-8027-b1ec6f71b5cf.png"> 
+<img width="521" alt="component" src="https://user-images.githubusercontent.com/34087946/97771051-9256f880-1b7c-11eb-8df1-033992416573.png">
 
-<img width="265" alt="organization of component" src="https://user-images.githubusercontent.com/60940673/97445926-248ab100-1971-11eb-8148-d62257006d2b.png">
+<img width="265" alt="organization of component" src="https://user-images.githubusercontent.com/34087946/97771053-9551e900-1b7c-11eb-9a50-49f3462de4f8.png">
 
 ### Frontend Algorithms
 
