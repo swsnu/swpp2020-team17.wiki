@@ -6,8 +6,8 @@ Rev 1.0 2020-10-27 - initial version
 
 # System Architecture
 ## Bird's eye view
-![birds-eye](https://user-images.githubusercontent.com/28827932/97774447-32bc1580-1b9b-11eb-806c-c58ad4eae6ec.png)
-
+![birds-eye-3](https://user-images.githubusercontent.com/28827932/97774880-dce96c80-1b9e-11eb-88eb-97edcd0e73d5.png)
+---
 
 ## MVC pattern
 ![VMC](https://user-images.githubusercontent.com/26455280/97210932-a52a9f80-1801-11eb-8778-d3d7bc1c63d2.PNG)
