@@ -1,6 +1,8 @@
 # Document Revision History
 Rev 1.0 2020-10-27 - initial version
 - 1.0 : initial version
+- 1.1 : Add bird's eye view
+- 1.2 : Update docs hierarchy
 
 # System Architecture
 ## Bird's eye view
