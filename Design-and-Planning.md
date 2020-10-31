@@ -246,7 +246,7 @@ onClickSetting(): Redirect to Setting page.
 
 9. Comment   
 - onClickEdit(): Change content of selected comment.
-- onClickDelete(): Delete selected commentcomponents.
+- onClickDelete(): Delete selected comment.
 
 
 ### Frontend Relations
