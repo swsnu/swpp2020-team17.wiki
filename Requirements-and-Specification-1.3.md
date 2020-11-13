@@ -1,7 +1,7 @@
 # Requirements and Specification
 
 ## Document Revision History
-Rev. 1.1 2020-10-17 - Revised in format
+Rev. 1.1 2020-10-17 - Revised in format   
 Rev. 1.3 2020-11-13 - UserStory revised overally
 * 1.0 : Initial version
 * 1.1 : Revised in format
