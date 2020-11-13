@@ -42,11 +42,11 @@ The functionality and the requirement for each page are as follows:
 #### Login Part
 1. Login Page (‘/login‘)
 * If the user clicks ‘Login with Discord’ button, login is handled by Discord API.
-* If the user is new, get user info(‘username’ and ‘profile image’) from Discord account.
+* If the user is new, get user info(‘username’ and ‘avatar’) from Discord account.
 
 
 #### Posts Part
-2. Posts Page (‘/‘)
+2. Posts Page (‘/post‘)
 * Show posts with chosen game tags
   * If the user has no tag, “Search Your Game Tag” is shown.
 * If the user sets ‘See Friend’s Posts’ toggle, show friends’ posts, and if not, show recommended posts.
@@ -55,7 +55,7 @@ The functionality and the requirement for each page are as follows:
   * If the user clicks ‘shallWe’ button, the author of the post receives shallWe.
   * If the user clicks ‘like’ button, the number of likes of the post increments by 1.
   * If the user clicks ‘comment’ button, shows Comment pop-up.
-  * If the user clicks ‘profile image’ of the author, redirect to UserPage of the author.
+  * If the user clicks ‘avatar’ of the author, redirect to UserPage of the author.
 
 3. Comment Pop-up
 * Show comments of certain post.
@@ -103,10 +103,10 @@ The functionality and the requirement for each page are as follows:
 * If the user clicks ‘search’ button, show list of searched games and users by getting ‘searched text’ as user input.
   * Searched game has ‘delete’ button if the user has corresponding tag, and has ‘add’ button if not.
   * Searched user has ‘unfollow’ button if he/she is a friend of the user, and has ’follow’ button if not.
-  * If the user clicks ‘profile image’ of searched user, redirect to UserPage of searched user.
+  * If the user clicks ‘avatar’ of searched user, redirect to UserPage of searched user.
 
 9. User Page (‘/user/:id’)
-* Show his/her profile with introduction and posts with chosen game tags.
+* Show his/her avatar with introduction and posts with chosen game tags.
 * If the user clicks a post, shows ViewSelectedPost pop-up.
 * If the user clicks ‘follow’ button, he/she is added to the user’s friend.
 * If the user clicks ‘shallWe’ button, shallWe is sent to him/her.
@@ -118,7 +118,7 @@ The functionality and the requirement for each page are as follows:
 
 #### MyPage Part
 11. My Page (‘/user/:id’)
-* Show my profile, friend list, and my posts with chosen game tags.
+* Show my avatar, friend list, and my posts with chosen game tags.
 * If the user clicks a post, shows ViewSelectedPost pop-up.
 * If the user clicks ‘setting’ button, redirect to Setting page.
 * If the user clicks ‘Create Post’ button, redirect to CreatePost page.
@@ -135,7 +135,7 @@ The functionality and the requirement for each page are as follows:
 * If the user clicks ‘submit’ button, new post is created. 
 
 14. Setting Page (‘/user/:id/setting’)
-* Information of the user(‘profile image’, ’username’, ‘tag’s) are shown as placeholders.
+* Information of the user(‘avatar’, ’username’, ‘tag’s) are shown as placeholders.
 * If the user clicks ‘Save’ button, update user info by getting user inputs.
 * If the user unset ‘Receive shallWe’ toggle, the user does not receive shallWe’s.
 
@@ -172,7 +172,7 @@ Conatiners are based on ‘Page’ unit of our service, where the components are
 - onClickTag() : Toggle the selected tag ( display posts filtered by selected tags )
 
 3. Setting   
-- onClickSave(profileImage : image, username : string, tags : int) : Save changed - information about user.
+- onClickSave(avatar : image, username : string, tags : int) : Save changed - information about user.
 
 4. Post   
 - onTogglePostType() :  Toggle whether to watch recommended global posts or only friend’s posts
@@ -226,7 +226,7 @@ onClickSetting(): Redirect to Setting page.
 - onClickComment(content: string): Make new comment. Disabled if content is empty.
 
 4. User   
-- onClickProfileImage(): Redirect to Userpage page of the selected user.
+- onClickAvatar(): Redirect to Userpage page of the selected user.
 
 5. PostInUserPage   
 - onClickEdit(): Redirect to CreatePost page of the selected post.
