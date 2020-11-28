@@ -4,6 +4,7 @@ Rev 1.0 2020-10-27 - initial version
 - 1.1 : Add bird's eye view
 - 1.2 : Update docs hierarchy
 - 1.3 : Update model, view details
+- 1.4 : Revise about chatroom discord
 
 # System Architecture
 ## Bird's eye view
@@ -35,7 +36,7 @@ Rectangle represents relation schema. Schema attributes are in the upper box, an
 
 ### View
 The user interface for view design is shown below.
-![Frontend_2x](https://user-images.githubusercontent.com/28827932/97512174-38afcc00-19cc-11eb-8bd0-d7fedd436341.png)
+![스크린샷 2020-11-28 오전 10 23 12](https://user-images.githubusercontent.com/60940673/100490999-c580ad80-3163-11eb-83d3-4c4a6931e2e7.png)
 
 
 The functionality and the requirement for each page are as follows:
@@ -86,7 +87,6 @@ The functionality and the requirement for each page are as follows:
   * If the user clicks ‘follow’ button of a member, he/she is added as friend.
   * If the user clicks ‘invite’ button, show Invite pop-up.
 * Members can chat in this page.
-* If the user clicks ‘Discord’ button, discord link of the room is copied.
 * Host of the room can set ‘global’ toggle, ‘chatroom name’ and ‘max personnel’.
   * If ‘Global’ toggle is set, the room is shown in lobby.
   * If the user clicks ‘chatroom name’, show Create New Room pop-up so that the user can edit ‘chatroom name’ and ‘max personnel’.
