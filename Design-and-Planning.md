@@ -36,7 +36,7 @@ Rectangle represents relation schema. Schema attributes are in the upper box, an
 
 ### View
 The user interface for view design is shown below.
-![스크린샷 2020-11-28 오전 10 23 12](https://user-images.githubusercontent.com/60940673/100490999-c580ad80-3163-11eb-83d3-4c4a6931e2e7.png)
+![스크린샷 2020-11-28 오전 10 23 12](https://user-images.githubusercontent.com/60940673/100490999-c580ad80-3163-11eb-83d3-4c4a6931e2e7.png)
 
 
 The functionality and the requirement for each page are as follows:
@@ -49,17 +49,14 @@ The functionality and the requirement for each page are as follows:
 
 #### Posts Part
 2. Posts Page (‘/post‘)
-* Show posts with chosen game tags
-  * If the user has no tag, “Search Your Game Tag” is shown.
-* If the user sets ‘See Friend’s Posts’ toggle, show friends’ posts, and if not, show recommended posts.
 * Post has ‘shallWe’, ’like’, ‘comment’ buttons.
   * If the user is in a room, ‘shallWe’ button is disabled.
   * If the user clicks ‘shallWe’ button, the author of the post receives shallWe.
   * If the user clicks ‘like’ button, the number of likes of the post increments by 1.
-  * If the user clicks ‘comment’ button, shows Comment pop-up.
+  * If the user clicks ‘comment’ button, shows Comment.
   * If the user clicks ‘avatar’ of the author, redirect to UserPage of the author.
 
-3. Comment Pop-up
+3. Commen
 * Show comments of certain post.
 * Get ‘comment’ as user input.
 * If user clicks ‘submit’, comment is saved.
@@ -68,14 +65,12 @@ The functionality and the requirement for each page are as follows:
 #### Lobby Part
 4. Lobby Page (‘/lobby’)
 * Show shallWe’s, and rooms with chosen game tags
-* If the user clicks ‘Create New Room’ button, show CreateRoom pop-up.
+* If the user clicks ‘Create New Room’ button, redirect to CreateRoom page.
 * The list of shallWe’s are shown above the list of rooms.
   * ShallWe has ‘Sure’ and ‘Sorry’ button. 
-    * ‘Sure’ button is disabled when the user is already in a room.
     * If the user clicks ‘Sure’ button, redirect to the room.
     * If the user clicks ‘Sorry’ button, the shallWe disappears.
   * Room has ‘Join’ button.
-    * ‘Join’ button is disabled when the user is already in a room.
     * If the user clicks ‘Join’ button, redirect to the room.
 
 5. Create New Room Pop-up
@@ -85,7 +80,6 @@ The functionality and the requirement for each page are as follows:
 6. Chatroom Page (‘/lobby/:id’)
 * Members are listed in left. 
   * If the user clicks ‘follow’ button of a member, he/she is added as friend.
-  * If the user clicks ‘invite’ button, show Invite pop-up.
 * Members can chat in this page.
 * Host of the room can set ‘global’ toggle, ‘chatroom name’ and ‘max personnel’.
   * If ‘Global’ toggle is set, the room is shown in lobby.
@@ -121,14 +115,11 @@ The functionality and the requirement for each page are as follows:
 11. My Page (‘/user/:id’)
 * Show my avatar, friend list, and my posts with chosen game tags.
 * If the user clicks a post, shows ViewSelectedPost pop-up.
-* If the user clicks ‘setting’ button, redirect to Setting page.
 * If the user clicks ‘Create Post’ button, redirect to CreatePost page.
 
 12. ViewSelectedPost Pop-up in My Page
 * Show details of certain post
 * Function similarly as post in Posts page, but no ‘shallWe’ button.
-  * Instead, it has ‘edit’ and ‘delete’ button.
-  * If the user clicks ‘edit’ button, redirect to CreatePost page.
   * If the user clicks ‘delete’ button, the post is deleted.
 
 13. CreatePost Page (‘/user/:id/create’)
@@ -219,7 +210,7 @@ Conatiners are based on ‘Page’ unit of our service, where the components are
 - onClickMyPageButton(): Redirect to Mypage page.
 
 2. Profile   
-onClickSetting(): Redirect to Setting page.
+- onClickSetting(): Redirect to Setting page.
 
 3. MainPost   
 - onSendShallWe(): Send 'ShallWe' to author of the post.
@@ -246,7 +237,6 @@ onClickSetting(): Redirect to Setting page.
 - onClickCreateNewRoom(): Make new Chatroom and redirect to the Chatroom page.
 
 9. Comment   
-- onClickEdit(): Change content of selected comment.
 - onClickDelete(): Delete selected comment.
 
 
@@ -286,5 +276,4 @@ Django : Python unit Test
 ## Acceptance & Integration Testing
 Acceptance and integration testing would be done after implementation. In sprint 5, we would use Cucumber for acceptance testing with user stories in sprint 1. Also, we would use Trevis CI for Integration testing.
 
-Acceptance Testing : Cucumber   
 Integration Testing : Trevis CI
