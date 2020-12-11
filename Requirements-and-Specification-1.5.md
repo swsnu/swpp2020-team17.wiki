@@ -57,7 +57,7 @@ To sum up, **shallWeGame** is distinct from the existing services by the followi
 
 
 ## User Interface Requirements
-![스크린샷 2020-11-28 오전 10 23 12](https://user-images.githubusercontent.com/60940673/100490999-c580ad80-3163-11eb-83d3-4c4a6931e2e7.png)
+<img width="817" alt="pic" src="https://user-images.githubusercontent.com/60940673/101873022-94739480-3bc9-11eb-9601-15919d59cec0.png">
 
 ## User Stories
 ### Common Features
