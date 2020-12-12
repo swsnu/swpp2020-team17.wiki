@@ -74,7 +74,7 @@ The functionality and the requirement for each page are as follows:
   * Room has ‘Join’ button.
     * If the user clicks ‘Join’ button, redirect to the room.
 
-5. Create New Room Pop-up
+5. Create New Room ('/RoomInfo')
 * Get ‘chatroom name’, ‘tag’, ‘max personnel’  as user input.
 * If the user clicks ‘Create’ button, new chatroom is created and redirect to the chatroom.
 
@@ -85,48 +85,40 @@ The functionality and the requirement for each page are as follows:
 * Host of the room can set ‘global’ toggle, ‘chatroom name’ and ‘max personnel’.
   * If ‘Global’ toggle is set, the room is shown in lobby.
 
-
-7. Invite Friend Pop-up
-* There are 'Invite' buttons for each friend.
-  * 'Invite' button is disabled if a friend is logged-out.
-  * If the user clicks the buttons, invitation is sent to him/her.
-
-
 #### Search Part
-8. Search Page (‘/search’)
+7. Search Page (‘/search’)
 * Search games or users
 * If the user clicks ‘search’ button, show list of searched games and users by getting ‘searched text’ as user input.
   * Searched game has ‘delete’ button if the user has corresponding tag, and has ‘add’ button if not.
   * Searched user has ‘unfollow’ button if he/she is a friend of the user, and has ’follow’ button if not.
   * If the user clicks ‘avatar’ of searched user, redirect to UserPage of searched user.
 
-9. User Page (‘/user/:id’)
+8. User Page (‘/user/:id’)
 * Show his/her avatar with introduction and posts with chosen game tags.
-* If the user clicks a post, shows ViewSelectedPost pop-up.
+* If the user clicks a post, shows ViewSelectedPost (redirect).
 * If the user clicks ‘follow’ button, he/she is added to the user’s friend.
 * If the user clicks ‘shallWe’ button, shallWe is sent to him/her.
 
-10. ViewSelectedPost Pop-up in User Page
+9. ViewSelectedPost in User Page ('/post/:id')
 * Show details of certain post
 * Function as same as post in Posts page.
 
-
 #### MyPage Part
-11. My Page (‘/user/:id’)
+10. My Page (‘/user/:id’)
 * Show my avatar, friend list, and my posts with chosen game tags.
-* If the user clicks a post, shows ViewSelectedPost pop-up.
+* If the user clicks a post, shows ViewSelectedPost (redirect).
 * If the user clicks ‘Create Post’ button, redirect to CreatePost page.
 
-12. ViewSelectedPost Pop-up in My Page
+11. ViewSelectedPost from My Page ('/post/:id')
 * Show details of certain post
 * Function similarly as post in Posts page, but no ‘shallWe’ button.
   * If the user clicks ‘delete’ button, the post is deleted.
 
-13. CreatePost Page (‘/user/:id/create’)
+12. CreatePost Page (‘/user/:id/create’)
 * Get game tag, image, and text as user inputs.
 * If the user clicks ‘submit’ button, new post is created. 
 
-14. Setting Page (‘/user/:id/setting’)
+13. Setting Page (‘/user/:id/setting’)
 * Information of the user(‘avatar’, ’username’, ‘tag’s) are shown as placeholders.
 * If the user clicks ‘Save’ button, update user info by getting user inputs.
 * If the user unset ‘Receive shallWe’ toggle, the user does not receive shallWe’s.
@@ -142,7 +134,7 @@ Left side is the view part(frontend) and right side is model part(backend). Left
 
 Here is frontend containers and components.   
 The attributes and the methods of each container and component are listed in each box.   
-Conatiners are based on ‘Page’ unit of our service, where the components are composed of sub-components, main-components(which consists sub-components), independent components(which has no relationship with other components), and Popup Components(overlaps with other components described before).
+Conatiners are based on ‘Page’ unit of our service, where the components are composed of sub-components, main-components(which consists sub-components), independent components(which has no relationship with other components)
 
 ### Frontend Components
 <img width="498" alt="container" src="https://user-images.githubusercontent.com/60940673/97445700-e68d8d00-1970-11eb-998a-674c91f25416.png">
@@ -190,7 +182,6 @@ Conatiners are based on ‘Page’ unit of our service, where the components are
 
 8. Chatroom   
 - onToggleGlobal(): If toggled as Global, recent chatroom will be visible to everyone.
-- onClickInvite(): Selected friend will get invitation to enter recent chatroom.
 - onClickSendButton(): If message input is not blank, the content will be sent to Chat log.
    
    
