@@ -5,6 +5,7 @@ Rev 1.0 2020-10-27 - initial version
 - 1.2 : Update docs hierarchy
 - 1.3 : Update model, view details
 - 1.4 : Revise about chatroom discord
+- 1.5 : Revise overall feature
 
 # System Architecture
 ## Bird's eye view
@@ -83,7 +84,6 @@ The functionality and the requirement for each page are as follows:
 * Members can chat in this page.
 * Host of the room can set ‘global’ toggle, ‘chatroom name’ and ‘max personnel’.
   * If ‘Global’ toggle is set, the room is shown in lobby.
-  * If the user clicks ‘chatroom name’, show Create New Room pop-up so that the user can edit ‘chatroom name’ and ‘max personnel’.
 
 
 7. Invite Friend Pop-up
@@ -163,42 +163,35 @@ Conatiners are based on ‘Page’ unit of our service, where the components are
 - onClickCreatePost() : Redirect to CreatePost page
 - onClickTag() : Toggle the selected tag ( display posts filtered by selected tags )
 
-3. Setting   
-- onClickSave(avatar : image, username : string, tags : int) : Save changed - information about user.
-
-4. Post   
+3. Post   
 - onTogglePostType() :  Toggle whether to watch recommended global posts or only friend’s posts
 
-5. Search   
+4. Search   
 - onClickSearch(keyword : string) : Search and show the result of users and tags objects with the keyword in their name
 - onClickAddTag() : Add selected tag to taglist of user. Added tags are shown as toggle type buttons on My Page, User Page, Post Page and Lobby.
 - onClickDeleteTag() : Delete selected tag from taglist of user.
 - onClickFollowUser() : Add selected user to userlist of user.
 - onClickUnfollowUser() : Delete selected user from userlist of user.
 
-6. Lobby   
+5. Lobby   
 - onClickCreateNewRoom() : Create new chatroom and redirect to it with user in it.
 - onToggleTag() : Toggle the clicked tag. Chatrooms with selected tags are shown to the user.
 - onClickJoin() : Redirect to selected chatroom.
 - onClickSure() : By answering yes to shallWe, user redirects to selected chatroom.
 - onClickSorry() : By rejecting the shallWe, the chatroom disappears from the chatroom list. 
 
-7. CreatePost   
+6. CreatePost   
 - onClickCreatePost(image: image, content: content, tags: int) : Create new post and redirects to MyPage.
-- onClickBack() : Alert user to decide whether to go back to MyPage. If user answers yes, redirects to MyPage. 
 
-
-8. UserPage   
+7. UserPage   
 - onClickFollowUser() : Add selected user to userlist of user.
 - onClickUnfollowUser() : Delete selected user from userlist of user.
 - onClickUserPost() : Pop up the selected post with details.
-- onClickBack() : Redirects to the page where user entered recent UserPage.
 
-9. Chatroom   
+8. Chatroom   
 - onToggleGlobal(): If toggled as Global, recent chatroom will be visible to everyone.
 - onClickInvite(): Selected friend will get invitation to enter recent chatroom.
 - onClickSendButton(): If message input is not blank, the content will be sent to Chat log.
-- onClickRoomInfo(): Host can change chatroom name, game tag, maximum number of users through the ‘Room Information’ pop up.
    
    
 #### [Components]
@@ -209,34 +202,29 @@ Conatiners are based on ‘Page’ unit of our service, where the components are
 - onClickSearchButton(): Redirect to Search page.
 - onClickMyPageButton(): Redirect to Mypage page.
 
-2. Profile   
-- onClickSetting(): Redirect to Setting page.
-
-3. MainPost   
+2. MainPost   
 - onSendShallWe(): Send 'ShallWe' to author of the post.
 - onClickLike(): increase likes of the post.
 - onClickComment(content: string): Make new comment. Disabled if content is empty.
 
-4. User   
+3. User   
 - onClickAvatar(): Redirect to Userpage page of the selected user.
 
-5. PostInUserPage   
-- onClickEdit(): Redirect to CreatePost page of the selected post.
+4. PostInUserPage   
 - onClickDelete(): Delete selected post.
 - onClickComment(): Pop up comments list.
 
-6. PostInGrid   
+5. PostInGrid   
 - onClickImage(): Pop up selected post.
 
-7. Tag    
+6. Tag    
 - onToggleTag(): Toggle state of selected tag.
 
-8. RoomInfo   
+7. RoomInfo   
 - onChangeTag(): Select tag of the room.
-- onChangeMaxUserNum(): Select maximum number of users in the room.
 - onClickCreateNewRoom(): Make new Chatroom and redirect to the Chatroom page.
 
-9. Comment   
+8. Comment   
 - onClickDelete(): Delete selected comment.
 
 
